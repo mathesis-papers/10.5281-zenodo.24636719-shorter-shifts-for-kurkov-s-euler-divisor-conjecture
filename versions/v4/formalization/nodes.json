@@ -1,0 +1,374 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "If $d>2$ and $d\\mid E_k$, then\n\\begin{equation}\n d\\mid E_{k+m\\varphi(d)}\\qquad(m\\geq0).\n\\end{equation}\nConsequently, for every $k\\ne3$,\n\\begin{equation}\n E_k\\mid E_{k+m\\varphi(E_k)}\\qquad(m\\geq0).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s10",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s10",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s10",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "For $r\\geq1$ and odd $u>1$, every multiple of $\\lambda(u)$ at least\n$H_r$ is a forward shift for divisibility by $2^r u$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "Let $p$ be an odd prime, $r\\geq1$, $q=p^r$, and\n$\\varepsilon_b=(-1)^{b(p-1)/2}$. For every $n\\geq0$,\n\\begin{equation}\n (1-\\varepsilon_bp^n)A_b(n)\n \\equiv\\sum_{\\substack{0\\leq h<q\\\\p\\nmid 2h+b}}\n          (-1)^h(2h+b)^n\\pmod q.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "If $q=p^r$ is an odd prime power and $k>0$, then\n\\[\n q\\mid E_k\\quad\\Longleftrightarrow\\quad\n q\\mid E_{k+m\\varphi(q)}\\qquad(m\\geq0).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s4",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "For every $s\\geq0$, $E_{2s}$ is odd and $2^s\\mid E_{2s+1}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "For every odd positive integer $d$, $k>0$, and $m\\geq0$,\n\\[\n d\\mid E_k\\quad\\Longleftrightarrow\\quad d\\mid E_{k+m\\varphi(d)}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "At $k=3$ the particular divisibility holds exactly for even $m$:\n\\[\n E_3\\mid E_{3+m\\varphi(E_3)}\\quad\\Longleftrightarrow\\quad 2\\mid m.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s7",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "If $d>2$ and $d\\mid E_k$, then\n\\[\n d\\mid E_{k+m\\lambda(d)}\\qquad(m\\geq0).\n\\]\nIn particular, $E_k\\mid E_{k+m\\lambda(E_k)}$ for every $k\\ne3$ and $m\\geq0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s8",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s8",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s8",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "For every odd positive integer $d$, $k>0$ and $m\\geq0$,\n\\[\n \\gcd(E_k,d)=\\gcd(E_{k+m\\lambda(d)},d).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s9",
+      "contributor": null,
+      "identity": "collected:oeis-a386381-ordinary-euler-totient-propagation:4:s9",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+      },
+      "lineage": "collected:oeis-a386381-ordinary-euler-totient-propagation:s9",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a386381-ordinary-euler-totient-propagation",
+      "scope": "in_scope",
+      "statement": "For an integer $r\\geq1$, call a positive integer $h$ a forward shift if\n$2^r\\mid E_k$ implies $2^r\\mid E_{k+h}$ for every $k\\geq0$.\nLet $H_r$ be the least even integer $\\geq\\log_2(r+2)$ and set\n\\[\n\\mathcal B_r=\\{b\\text{ odd}:r+1\\le b<r+1+H_r,\\ b-v_2(b+1)<r\\}.\n\\]\nThe forward shifts are exactly the positive even $h$ for which there is\nno $b\\in\\mathcal B_r$ with both $b-h\\geq r+1$ and\n$b-h-v_2(b-h+1)\\geq r$. In particular all even $h\\geq H_r$ work.\nIf $s_r$ is the least forward shift, then $s_{12}=4$ and\n\\[\n\\limsup_{r\\to\\infty}\\frac{s_r}{\\log_2 r}=1.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+      "toolchain": null,
+      "version": 4,
+      "work": "oeis-a386381-ordinary-euler-totient-propagation"
+    }
+  ]
+}

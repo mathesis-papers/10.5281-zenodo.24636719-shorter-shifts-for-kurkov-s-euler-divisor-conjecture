@@ -1,0 +1,123 @@
+{
+  "arithmetic": "exact integers",
+  "corrected_sum": {
+    "branches": [
+      0,
+      1
+    ],
+    "indices": [
+      0,
+      32
+    ],
+    "instances": 726,
+    "prime_powers": [
+      3,
+      9,
+      27,
+      5,
+      25,
+      125,
+      7,
+      49,
+      343,
+      11,
+      121
+    ]
+  },
+  "differential_recurrence_comparison": {
+    "equal": true,
+    "indices": [
+      0,
+      120
+    ]
+  },
+  "divisor_propagation": {
+    "instances_with_divisibility_premise": 3590,
+    "moduli": [
+      3,
+      256
+    ],
+    "multipliers": [
+      0,
+      4
+    ],
+    "positive_shift_instances": 2872,
+    "starting_indices": [
+      0,
+      120
+    ]
+  },
+  "euler_generation": {
+    "indices": [
+      0,
+      1120
+    ],
+    "method": "Entringer triangle"
+  },
+  "excluded_index_characterization": {
+    "index": 3,
+    "instances": 61,
+    "multipliers": [
+      0,
+      60
+    ]
+  },
+  "odd_modulus_equivalence": {
+    "instances": 76200,
+    "multipliers": [
+      0,
+      4
+    ],
+    "odd_moduli": [
+      3,
+      255
+    ],
+    "starting_indices": [
+      1,
+      120
+    ]
+  },
+  "particular_family": {
+    "excluded_index": 3,
+    "instances": 35,
+    "multipliers": [
+      0,
+      4
+    ],
+    "starting_indices": [
+      0,
+      7
+    ]
+  },
+  "scope": "Finite exact calculations supporting the stated written proofs.",
+  "signed_recurrence_comparison": {
+    "branches": [
+      0,
+      1
+    ],
+    "equal": true,
+    "indices": [
+      0,
+      64
+    ]
+  },
+  "signed_zero_transfer": {
+    "instances_with_zero_premise": 1444,
+    "multipliers": [
+      0,
+      3
+    ],
+    "starting_indices": [
+      1,
+      32
+    ]
+  },
+  "status": "pass",
+  "two_primary": {
+    "indices": [
+      0,
+      1120
+    ],
+    "instances": 1121
+  }
+}

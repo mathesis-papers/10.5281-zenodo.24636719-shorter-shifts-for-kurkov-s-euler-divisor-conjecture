@@ -1,0 +1,15 @@
+{
+  "id": "oeis-a386381-ordinary-euler-totient-propagation",
+  "revision": 4,
+  "problem_ids": ["oeis-a386381-ordinary-euler-totient-propagation"],
+  "topic": "Kurkov's Conjecture 2 on divisors of ordinary Euler up/down numbers",
+  "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "Both clauses of Kurkov's Conjecture 2 (OEIS A386381, FORMULA, revision 31, 18 November 2026) already follow from Young (2001, Theorem 3.3), or equivalently from Carlitz (1954, equations (1.5)–(1.6)), together with the classical 2-adic valuation of tangent numbers. Theorem 1, Lemma 3 and Corollary 5 give a self-contained re-derivation and the odd-modulus equivalence. The new results are the Carmichael shift bound (Theorem 7), odd-modulus gcd periodicity (Corollary 8), the exact forward-shift criterion modulo 2^r (Theorem 9), and a mixed-modulus shift bound (Corollary 10). The least positive forward shift modulo 2^r has limsup ratio 1 to log2(r).",
+  "summary": "Both clauses of Kurkov's Conjecture 2 already follow from Young (Theorem 3.3), or equivalently Carlitz (equations (1.5)–(1.6)), together with the classical 2-adic valuation of tangent numbers. Theorem 1, Lemma 3 and Corollary 5 give a self-contained re-derivation and the odd-modulus equivalence. The new results are Theorem 7 (Carmichael shifts), Corollary 8 (odd-modulus gcd periodicity), Theorem 9 (exact forward shifts modulo powers of two with a sharp logarithmic bound), and Corollary 10 (a sufficient shift for mixed moduli).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+}

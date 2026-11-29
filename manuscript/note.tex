@@ -1,0 +1,507 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Shorter shifts for Kurkov's Euler-divisor conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Euler up/down numbers; propagation shifts; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Shorter shifts for Kurkov's Euler-divisor conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{27 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Both clauses of Kurkov's Conjecture~2 (OEIS A386381, FORMULA, revision~31,
+18 November 2026) already follow from Young
+\cite[Theorem~3.3]{young}, or equivalently from Carlitz
+\cite[(1.5)--(1.6)]{carlitz}, together with the classical $2$-adic
+valuation of tangent numbers. Theorem~\ref{thm:main},
+Lemma~\ref{lem:odd}, and Corollary~\ref{cor:odd} give a self-contained
+re-derivation and the odd-modulus equivalence. The new results are the
+Carmichael shift bound (Theorem~\ref{thm:carmichael}), odd-modulus gcd
+periodicity (Corollary~\ref{cor:gcd}), the exact forward-shift criterion
+modulo $2^r$ (Theorem~\ref{thm:least}), and a mixed-modulus shift bound
+(Corollary~\ref{cor:mixed}). In particular, the least positive forward
+shift modulo $2^r$ has limsup ratio $1$ to $\log_2 r$.
+\end{abstract}
+
+\section{The conjecture and the ordinary Euler numbers}
+
+Let $E_n$ be the ordinary Euler up/down numbers, defined by
+\[
+ U(x)=\sec x+\tan x=\sum_{n\geq0} E_n\frac{x^n}{n!}.
+\]
+Their first values are $1,1,1,2,5,16,61,272$; this is OEIS A000111
+\cite{ordinary}. For a positive integer $d$, let $\varphi(d)$ count the
+integers from $1$ to $d$ relatively prime to $d$; in particular
+$\varphi(1)=1$. All indices and shift multipliers below are nonnegative
+integers. Kurkov's Conjecture~2 \cite[FORMULA, Conjecture~2]{posing}
+concerns $E_n$, although the sequence catalogued as A386381 is a different,
+weighted Entringer diagonal.
+
+\begin{theorem}\label{thm:main}
+If $d>2$ and $d\mid E_k$, then
+\begin{equation}\label{eq:main}
+ d\mid E_{k+m\varphi(d)}\qquad(m\geq0).
+\end{equation}
+Consequently, for every $k\ne3$,
+\begin{equation}\label{eq:particular}
+ E_k\mid E_{k+m\varphi(E_k)}\qquad(m\geq0).
+\end{equation}
+\end{theorem}
+
+Both clauses of Kurkov's Conjecture~2 already follow from Young
+\cite[Theorem~3.3]{young}, or equivalently from Carlitz
+\cite[(1.5)--(1.6)]{carlitz}, together with the classical $2$-adic valuation
+of tangent numbers. We re-derive the two clauses in
+Theorem~\ref{thm:main}; Lemma~\ref{lem:odd} and Corollary~\ref{cor:odd}
+give the odd-prime-power argument and its odd-modulus equivalence.
+The new results are Theorem~\ref{thm:carmichael} and
+Corollary~\ref{cor:gcd}, giving the Carmichael shift and odd-modulus gcd
+periodicity, and Theorem~\ref{thm:least} and Corollary~\ref{cor:mixed},
+giving the exact criterion for powers of two and a sufficient shift for
+mixed moduli.
+
+The odd-prime argument is a finite-sum form of the corrected Euler-polynomial
+congruences of Young \cite[(3.9)--(3.13)]{young}.
+The correction factor is essential: it transfers zeros at every positive
+index, including indices smaller than the exponent of the prime power.
+This is different from eventual periodicity of all residues, studied for
+the same ordinary sequence by Ramassamy \cite[Section~1]{ramassamy}.
+G\"ule\c{c} \cite[Proposition~4.4(iii) and Theorem~5.9]{gulec} gives a full
+frequency expansion at positive indices and determines the exact eventual
+periods at odd prime powers. Those periods do not on their own give
+the all-index zero-divisibility statement. Jha
+\cite[Theorem~2.1 and Remark~2]{jha} gives the signed congruence at prime
+moduli for all positive indices, and at prime powers for starting indices
+at least the prime-power exponent.
+Alekseyev's answer \cite{aleks} treats part of Kurkov's particular family
+using eventual-period bounds.
+We re-derive the required congruence directly so that the early indices are
+explicit, then treat the factor of two separately.
+
+\section{Odd prime powers}
+
+For $b\in\{0,1\}$ define integers $A_b(n)$ by the formal identity
+\begin{equation}\label{eq:signed}
+ F_b(t)=\frac{2e^{bt}}{1+e^{2t}}
+       =\sum_{n\geq0}A_b(n)\frac{t^n}{n!}.
+\end{equation}
+Indeed, $A_b(0)=1$, and comparison of coefficients gives, for $n>0$,
+\begin{equation}\label{eq:integral}
+ A_b(n)=b^n-\sum_{j=0}^{n-1}\binom nj2^{n-j-1}A_b(j),
+\end{equation}
+which proves integrality by induction. Since $F_1=\operatorname{sech}t$
+and $F_0=1-\tanh t$, substitution of $it$ into the secant and tangent
+series gives
+\begin{equation}\label{eq:bridge}
+ A_1(2s)=(-1)^sE_{2s},\qquad
+ A_0(2s+1)=(-1)^{s+1}E_{2s+1}.
+\end{equation}
+Here $A_1$ has zero odd coefficients, and $A_0$ has zero even coefficients
+of positive index. In the power sums below $z^0=1$, also when $z=0$.
+
+\begin{lemma}\label{lem:sum}
+Let $p$ be an odd prime, $r\geq1$, $q=p^r$, and
+$\varepsilon_b=(-1)^{b(p-1)/2}$. For every $n\geq0$,
+\begin{equation}\label{eq:corrected}
+ (1-\varepsilon_bp^n)A_b(n)
+ \equiv\sum_{\substack{0\leq h<q\\p\nmid 2h+b}}
+          (-1)^h(2h+b)^n\pmod q.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The finite alternating identity recorded by Carlitz \cite[(1.5)--(1.6)]{carlitz}
+can be used to derive this congruence. In exponential-series form, for
+any odd positive integer $L$, the finite geometric identity gives
+\[
+ 2\sum_{h=0}^{L-1}(-1)^he^{(2h+b)t}
+       =(1+e^{2Lt})F_b(t).
+\]
+For a nonnegative integer $u$, replace $t$ by $ut$ and take the $n$th
+derivative at zero:
+\[
+ 2\sum_{h=0}^{L-1}(-1)^h\bigl(u(2h+b)\bigr)^n
+ =2u^nA_b(n)+
+   \sum_{j=1}^{n}\binom nj(2uL)^j u^{n-j}A_b(n-j).
+\]
+The empty last sum is zero when $n=0$. If an odd $q$ divides $uL$, every
+term of that sum is divisible by $q$. Since $2$ is invertible modulo $q$,
+\begin{equation}\label{eq:moment}
+ \sum_{h=0}^{L-1}(-1)^h\bigl(u(2h+b)\bigr)^n
+       \equiv u^nA_b(n)\pmod q.
+\end{equation}
+First take $L=q,u=1$. The terms in the resulting sum whose frequencies
+are divisible by $p$ have precisely the indices
+\[
+ h=pv+\frac{b(p-1)}2,\qquad 0\leq v<p^{r-1}.
+\]
+For these indices $2h+b=p(2v+b)$ and
+$(-1)^h=\varepsilon_b(-1)^v$. Applying \eqref{eq:moment} again, now
+with $L=p^{r-1},u=p$, shows that their sum is congruent to
+$\varepsilon_bp^nA_b(n)$ modulo $q$. Subtracting it proves
+\eqref{eq:corrected}.
+\end{proof}
+
+\begin{lemma}\label{lem:odd}
+If $q=p^r$ is an odd prime power and $k>0$, then
+\[
+ q\mid E_k\quad\Longleftrightarrow\quad
+ q\mid E_{k+m\varphi(q)}\qquad(m\geq0).
+\]
+\end{lemma}
+
+\begin{proof}
+Put $N=k+m\varphi(q)$ and choose $b=1$ when $k$ is even and $b=0$
+when $k$ is odd. Every frequency on the right of \eqref{eq:corrected}
+is a unit modulo $q$. Euler's theorem therefore makes that sum identical
+at exponents $k$ and $N$. If $q\mid A_b(k)$, it follows that
+$(1-\varepsilon_bp^N)A_b(N)\equiv0\pmod q$.
+Because $N>0$, the factor $1-\varepsilon_bp^N$ is congruent to $1$
+modulo $p$ and is a unit modulo $p^r$. Thus $q\mid A_b(N)$.
+Conversely, the same equality of sums and invertibility of
+$1-\varepsilon_bp^k$ show that $q\mid A_b(N)$ implies $q\mid A_b(k)$.
+Finally, $\varphi(q)=p^{r-1}(p-1)$ is even, so $N$ and $k$ have the
+same parity. The sign identities \eqref{eq:bridge} give the conclusion.
+\end{proof}
+
+\section{The power of two and assembly}
+
+\begin{lemma}\label{lem:two}
+For every $s\geq0$, $E_{2s}$ is odd and $2^s\mid E_{2s+1}$.
+\end{lemma}
+
+\begin{proof}
+Write $S(x)=\sec x$ and $T(x)=\tan x$. Their differential equations are
+$T'=1+T^2$ and $S'=ST$. For $s\geq1$, the first gives
+\[
+ E_{2s+1}=\sum_{\substack{1\leq j\leq2s-1\\j\text{ odd}}}
+               \binom{2s}{j}E_jE_{2s-j}.
+\]
+When $j$ is odd, $\binom{2s}{j}$ is even: the identity
+$j\binom{2s}{j}=2s\binom{2s-1}{j-1}$ proves this immediately.
+Writing $j=2a+1$ and $2s-j=2c+1$ gives $a+c=s-1$.
+Strong induction, beginning with $E_1=1$, makes each summand divisible
+by $2\cdot2^a2^c=2^s$.
+
+The second differential equation gives, for $s\geq1$,
+\[
+ E_{2s}=\sum_{\substack{0\leq j\leq2s-2\\j\text{ even}}}
+                  \binom{2s-1}{j}E_jE_{2s-1-j}.
+\]
+Every term except $j=2s-2$ contains an odd-index Euler number of index
+at least $3$, hence an even factor by the first part. Reduction modulo
+$2$ leaves $E_{2s}\equiv(2s-1)E_{2s-2}\equiv E_{2s-2}$.
+Since $E_0=1$, induction proves oddness.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $m=0$ the assertion is the hypothesis. Assume $m>0$ and put
+$N=k+m\varphi(d)$. As $E_0=1$ and $d>2$, we have $k>0$.
+For every prime power $q=p^r$ dividing $d$, $\varphi(q)$ divides
+$\varphi(d)$. To see this, write $d=p^a v$ with $a\geq r$ and
+$p\nmid v$; then
+$\varphi(d)=p^{a-1}(p-1)\varphi(v)$ is a multiple of
+$\varphi(q)=p^{r-1}(p-1)$.
+For odd $p$, Lemma~\ref{lem:odd}, with shift multiplier
+$m\varphi(d)/\varphi(q)$, gives $q\mid E_N$.
+
+Suppose $2^a\mid d$ with $a\geq1$. Because $2\mid E_k$,
+Lemma~\ref{lem:two} implies that $k$ is odd, and $E_1=1$ gives
+$k\geq3$. Since $d>2$, $\varphi(d)$ is even: the units modulo $d$
+pair as $u$ and $d-u$, with no fixed point. Hence $N=2s+1$ is odd.
+Moreover $\varphi(d)\geq\varphi(2^a)=2^{a-1}$, so
+\[
+ N\geq3+2^{a-1}\geq2a+1.
+\]
+The last inequality follows from $2^{a-1}\geq2a-2$: check $a=1,2$,
+then double and use $4a-4\geq2a$ for $a\geq2$.
+Thus $s\geq a$ and Lemma~\ref{lem:two} gives $2^a\mid E_N$.
+Every prime-power factor of $d$ now divides the same integer $E_N$;
+their pairwise coprimality proves \eqref{eq:main}.
+
+For \eqref{eq:particular}, $E_0=E_1=E_2=1$ handles $k=0,1,2$.
+For completeness, $U''=UU'$ gives the positive recurrence
+\[
+ E_{n+2}=\sum_{j=0}^{n}\binom njE_jE_{n+1-j}.
+\]
+Its $j=0$ term shows that $E_{n+2}\geq E_{n+1}$; with $E_4=5$ this
+implies $E_k>2$ for $k\geq4$. Apply \eqref{eq:main} with $d=E_k$.
+\end{proof}
+
+\begin{corollary}\label{cor:odd}
+For every odd positive integer $d$, $k>0$, and $m\geq0$,
+\[
+ d\mid E_k\quad\Longleftrightarrow\quad d\mid E_{k+m\varphi(d)}.
+\]
+\end{corollary}
+\begin{proof}
+The assertion is immediate for $d=1$. For $d>1$, apply
+Lemma~\ref{lem:odd} to each prime power $q$ in $d$, with multiplier
+$m\varphi(d)/\varphi(q)$ as in the proof of Theorem~\ref{thm:main},
+and combine the equivalences. Oddness is essential: $8\nmid E_3=2$ but
+$8\mid E_{3+\varphi(8)}=E_7=272$. This refutes the converse in Kurkov's
+original biconditional, which Kurkov removed on 31 August 2025
+\cite[revisions~2 and~11]{posing}. Positivity is also essential:
+$5\nmid E_0=1$ but $5\mid E_{\varphi(5)}=E_4=5$.
+\end{proof}
+
+\begin{samepage}
+\begin{corollary}\label{cor:boundary}
+At $k=3$ the particular divisibility holds exactly for even $m$:
+\[
+ E_3\mid E_{3+m\varphi(E_3)}\quad\Longleftrightarrow\quad 2\mid m.
+\]
+\end{corollary}
+\begin{proof}
+$E_3=2$ and $\varphi(2)=1$. By Lemma~\ref{lem:two}, $E_{3+m}$ is
+even exactly when $3+m$ is odd. In particular $m=1$ gives the failure
+$2\nmid E_4=5$, which also shows why $d=2$ cannot be added to the
+unrestricted theorem.
+\end{proof}
+\end{samepage}
+
+\section{Carmichael shifts and greatest common divisors}
+
+Set $\lambda(1)=1$. For $d>1$, define the Carmichael function by
+\[
+ \lambda(d)=\mathop{\mathrm{lcm}}_{p^a\parallel d} c(p^a),\qquad
+ c(p^a)=
+ \begin{cases}
+  2^{a-2},&p=2,\ a\geq3,\\
+  p^{a-1}(p-1),&\text{otherwise}.
+ \end{cases}
+\]
+Here $p^a\parallel d$ means that $p^a$ divides $d$ but $p^{a+1}$ does not.
+Each component divides $\varphi(d)$, so $\lambda(d)\mid\varphi(d)$.
+For $d>2$ the value $\lambda(d)$ is even. Every odd prime power $q\mid d$
+satisfies $\varphi(q)\mid\lambda(d)$.
+
+\begin{theorem}\label{thm:carmichael}
+If $d>2$ and $d\mid E_k$, then
+\[
+ d\mid E_{k+m\lambda(d)}\qquad(m\geq0).
+\]
+In particular, $E_k\mid E_{k+m\lambda(E_k)}$ for every $k\ne3$ and $m\geq0$.
+\end{theorem}
+\begin{proof}
+Only $m>0$ needs proof. Put $N=k+m\lambda(d)$.
+Since $E_0=1$ and $d>2$, the starting index satisfies $k>0$.
+For an odd prime power $q\mid d$, apply Lemma~\ref{lem:odd} with multiplier
+$m\lambda(d)/\varphi(q)$. This proves $q\mid E_N$.
+
+Suppose $2^a\parallel d$, where $a\geq1$.
+Lemma~\ref{lem:two} and $E_1=1$ imply that $k$ is odd and $k\geq3$.
+Since $\lambda(d)$ is even, $N$ is odd. It is enough to show $N\geq2a+1$,
+for then Lemma~\ref{lem:two} gives $2^a\mid E_N$.
+For $a=1,2$, use $N\geq3+2=5$.
+For $a=3,4$, the hypothesis $2^a\mid E_k$ excludes $k=3$, since $E_3=2$;
+thus $k\geq5$. The respective bounds $\lambda(d)\geq2,4$ give
+$N\geq7,9$. For $a\geq5$, use
+\[
+ N\geq3+2^{a-2}\geq2a+1.
+\]
+The last inequality holds at $a=5$, and doubling its exponential term
+preserves it: $2(2a-2)\geq2(a+1)-2$ for $a\geq2$.
+Combining the coprime prime powers proves the first assertion.
+The particular family follows as in Theorem~\ref{thm:main}:
+$E_0=E_1=E_2=1$, while $E_k>2$ for $k\geq4$.
+\end{proof}
+
+\begin{corollary}\label{cor:gcd}
+For every odd positive integer $d$, $k>0$ and $m\geq0$,
+\[
+ \gcd(E_k,d)=\gcd(E_{k+m\lambda(d)},d).
+\]
+\end{corollary}
+\begin{proof}
+For each prime power $p^a\parallel d$ and each $1\leq e\leq a$,
+$\varphi(p^e)\mid\lambda(d)$.
+Lemma~\ref{lem:odd} with multiplier $m\lambda(d)/\varphi(p^e)$ therefore
+gives $p^e\mid E_k$ if and only if $p^e\mid E_{k+m\lambda(d)}$.
+The two greatest common divisors have identical prime-power divisors,
+hence are equal. For $d=1$ both sides are $1$.
+\end{proof}
+
+For example, $65\mid E_{12}=2702765$ and $\lambda(65)=12<48=\varphi(65)$.
+Theorem~\ref{thm:carmichael} gives $65\mid E_{12+12m}$, not just
+$65\mid E_{12+48m}$. The displayed shifts are sufficient; no assertion
+that they are least periods is needed. The oddness restriction in
+Corollary~\ref{cor:gcd} is essential, since
+$\gcd(E_3,8)=2$ but $\gcd(E_{3+\lambda(8)},8)=\gcd(16,8)=8$.
+
+\section{Least forward shifts for powers of two}
+
+Let $v_2$ denote the exponent of 2, extended additively to nonzero
+rationals. For every positive odd $k$,
+\begin{equation}\label{eq:valuation}
+v_2(E_k)=k-v_2(k+1).
+\end{equation}
+Indeed, if $k=2n-1$, the tangent-number identity of Brent and
+Harvey~\cite[eq.~(14)]{brent} gives
+$E_k=(-1)^{n-1}2^{2n}(2^{2n}-1)B_{2n}/(2n)$.
+The von Staudt--Clausen denominator theorem~\cite[\S2]{brent}
+gives $v_2(B_{2n})=-1$: the reduced denominator contains 2 exactly
+once because $2-1$ divides $2n$. Taking valuations gives
+\eqref{eq:valuation}. By Lemma~\ref{lem:two}, even indices have
+valuation zero.
+
+\begin{theorem}\label{thm:least}
+For an integer $r\geq1$, call a positive integer $h$ a forward shift if
+$2^r\mid E_k$ implies $2^r\mid E_{k+h}$ for every $k\geq0$.
+Let $H_r$ be the least even integer $\geq\log_2(r+2)$ and set
+\[
+\mathcal B_r=\{b\text{ odd}:r+1\le b<r+1+H_r,\ b-v_2(b+1)<r\}.
+\]
+The forward shifts are exactly the positive even $h$ for which there is
+no $b\in\mathcal B_r$ with both $b-h\geq r+1$ and
+$b-h-v_2(b-h+1)\geq r$. In particular all even $h\geq H_r$ work.
+If $s_r$ is the least forward shift, then $s_{12}=4$ and
+\[
+\limsup_{r\to\infty}\frac{s_r}{\log_2 r}=1.
+\]
+\end{theorem}
+
+\begin{proof}
+Every divisible index is odd and at least $r+1$, since
+$v_2(k+1)\geq1$ at odd $k$. Conversely, every odd $n\geq r+1+H_r$
+is divisible: $v_2(E_n)\geq n-\log_2(n+1)$, which increases with
+integer $n\geq1$. At the threshold its value is at least $r$ because
+$r+H_r+2\leq 2^{H_r}+H_r\leq 2^{H_r+1}$. In particular an odd
+shift fails on every sufficiently large odd index. For an even $h$,
+the only possible failed target is therefore a member $b$ of
+$\mathcal B_r$; its unique predecessor is $b-h$, and the stated test
+is precisely divisibility there. For $r=12$, $H_r=4$ and $h=2$ fails
+at $k=13$, since $v_2(E_{13})=12$ while $v_2(E_{15})=11$.
+
+For the upper limit, $s_r\leq H_r<\log_2(r+2)+2$. For the lower
+limit along a subsequence, fix an integer $a\geq4$, put
+$b=2^a-1$ and $r=2^a-a$. Then $v_2(E_b)=r-1$. For any positive even
+$h\leq a-1-\lceil\log_2 a\rceil$, we have $h<2^a$ and
+$v_2(2^a-h)=v_2(h)$. Thus
+\[
+v_2(E_{b-h})=b-h-v_2(h)\geq b-(a-1)=r.
+\]
+Such $h$ fail at $b-h$, and all odd $h$ fail by parity. Therefore
+$s_{2^a-a}>a-1-\lceil\log_2 a\rceil$. Since
+$\log_2(2^a-a)=a+o(1)$, the upper limit is exactly 1.
+\end{proof}
+
+\begin{corollary}\label{cor:mixed}
+For $r\geq1$ and odd $u>1$, every multiple of $\lambda(u)$ at least
+$H_r$ is a forward shift for divisibility by $2^r u$.
+\end{corollary}
+\begin{proof}
+$\lambda(u)$ is even, so Theorem~\ref{thm:least} preserves the
+power of two. Corollary~\ref{cor:gcd} preserves divisibility by $u$,
+since the hypothesis excludes $k=0$. Multiply the coprime divisors.
+\end{proof}
+
+\section{Coverage and supporting calculations}
+
+Conjecture~2 concerns divisibility, not equality of residues:
+$E_1=1$ and $E_{1+\varphi(3)}=E_3=2$ differ modulo~$3$.
+Conjecture~1 and Luschny's A060818 conjecture concern a different,
+weighted sequence.
+
+The exact statements of Theorem~\ref{thm:main} are the Lean declarations
+\texttt{divisor\_propagation} and \texttt{particular} in
+\href{https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean}{\nolinkurl{EulerDivisorPropagation.lean}}.
+The same file's \texttt{corrected\_sum} is Lemma~\ref{lem:sum}, and
+\texttt{odd\_prime\_power} is the forward direction of Lemma~\ref{lem:odd}.
+The signed identities and Lemma~\ref{lem:two} correspond to
+\texttt{signed\_even}, \texttt{signed\_odd}, \texttt{tangent\_power},
+and \texttt{secant\_odd} in
+\href{https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerTwoPrimary.lean}{\nolinkurl{EulerTwoPrimary.lean}}.
+The reverse direction of Lemma~\ref{lem:odd},
+Corollaries~\ref{cor:odd}, \ref{cor:boundary} and \ref{cor:gcd}, and
+Theorem~\ref{thm:carmichael} have written proofs above.
+Equation~\eqref{eq:valuation}, Theorem~\ref{thm:least}, and
+Corollary~\ref{cor:mixed} are established by the written argument in
+Section~5.
+
+The scripts \texttt{verify.py} and \nolinkurl{verify-carmichael.py}
+give finite checks of the sums, divisibility and gcd statements over
+the ranges in their accompanying JSON files. The script
+\nolinkurl{verify-two-shifts.py} compares the power-of-two shift
+criterion with direct divisibility of Entringer-triangle values over
+the finite ranges in its accompanying JSON file.
+
+\begin{thebibliography}{9}
+\bibitem{posing}
+M.~Kurkov, \emph{Main diagonal of A386363}, OEIS A386381,
+FORMULA, Conjecture~2; revision~31, 18 November 2026.
+\url{https://oeis.org/A386381/internal}.
+Authorship of the conjectures is also documented in the entry's
+\href{https://oeis.org/history?seq=A386381&start=20}{revision history},
+revision~16 (2 September 2025).
+For the original biconditional and its correction see also
+\href{https://oeis.org/history?seq=A386381\&start=30}{revision~2}
+(20 July 2025) and
+\href{https://oeis.org/history?seq=A386381\&start=20}{revision~11}
+(31 August 2025).
+
+\bibitem{ordinary}
+The OEIS Foundation Inc., \emph{Euler or up/down numbers}, OEIS A000111,
+FORMULA, exponential generating function $\sec x+\tan x$.
+\url{https://oeis.org/A000111/internal}.
+
+\bibitem{young}
+P.~T.~Young, \emph{Kummer congruences for values of Bernoulli and Euler
+polynomials}, Acta Arithmetica \textbf{99} (2001), 277--288,
+Theorem~3.3 and equations (3.9)--(3.13), pp.~282--283.
+\url{https://doi.org/10.4064/aa99-3-5}.
+
+\bibitem{carlitz}
+L.~Carlitz, \emph{A note on Euler numbers and polynomials},
+Nagoya Mathematical Journal \textbf{7} (1954), 35--43,
+equations (1.5)--(1.6), p.~35.
+\url{https://doi.org/10.1017/S0027763000018043}.
+
+\bibitem{ramassamy}
+S.~Ramassamy, \emph{Modular periodicity of the Euler numbers and a sequence
+by Arnold}, Arnold Mathematical Journal \textbf{3} (2018), 519--524,
+published online 22 January 2018, Section~1.
+\url{https://arxiv.org/abs/1712.08666}.
+
+\bibitem{gulec}
+B.~G\"ule\c{c}, \emph{Modular periodicity of the Euler up/down numbers at
+odd prime powers}, arXiv:2608.27058v2, 3 September 2026,
+Proposition~4.4 and Theorem~5.9.
+\url{https://arxiv.org/abs/2608.27058v2}.
+
+\bibitem{jha}
+S.~K.~Jha, \emph{A congruence for the number of alternating permutations},
+Missouri Journal of Mathematical Sciences \textbf{33} (2021), no.~1,
+99--104, Theorem~2.1 and Remark~2.
+\url{https://doi.org/10.35834/2021/3301099}.
+
+\bibitem{aleks}
+M.~Alekseyev, answer to M.~Kurkov, \emph{Property of Euler or up/down
+numbers}, MathOverflow, 20 July 2025.
+\url{https://mathoverflow.net/a/498033}.
+
+\bibitem{brent}
+R.~P.~Brent and D.~Harvey, \emph{Fast Computation of Bernoulli,
+Tangent and Secant Numbers}, arXiv:1108.0286v3 (5 September 2011),
+\S2 and eq.~(14). \url{https://arxiv.org/abs/1108.0286v3}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+\end{document}

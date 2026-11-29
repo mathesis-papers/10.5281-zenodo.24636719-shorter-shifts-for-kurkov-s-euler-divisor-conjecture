@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 93148,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "c9f13b3df3b57c8c5c59978caba06b5fc15c974dd11fab84ad29084781aacf35",
+      "sha256": "c9f13b3df3b57c8c5c59978caba06b5fc15c974dd11fab84ad29084781aacf35"
+    },
+    "source": {
+      "bytes": 16900,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "831c30069b5cdbb4b1c8c7e46a1430dbdd3f3a3789d1e30bcc3d6810b8a9cd7e",
+      "sha256": "831c30069b5cdbb4b1c8c7e46a1430dbdd3f3a3789d1e30bcc3d6810b8a9cd7e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Both clauses of Kurkov's Conjecture 2 (OEIS A386381, FORMULA, revision 31, 18 November 2026) already follow from Young (2001, Theorem 3.3), or equivalently from Carlitz (1954, equations (1.5)–(1.6)), together with the classical 2-adic valuation of tangent numbers. Theorem 1, Lemma 3 and Corollary 5 give a self-contained re-derivation and the odd-modulus equivalence. The new results are the Carmichael shift bound (Theorem 7), odd-modulus gcd periodicity (Corollary 8), the exact forward-shift criterion modulo 2^r (Theorem 9), and a mixed-modulus shift bound (Corollary 10). The least positive forward shift modulo 2^r has limsup ratio 1 to log2(r).",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 4,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "08b9b5837934d0788a827f9a89fc902a6d652e16",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/08b9b5837934d0788a827f9a89fc902a6d652e16/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 93148,
+      "sha256": "c9f13b3df3b57c8c5c59978caba06b5fc15c974dd11fab84ad29084781aacf35",
+      "url": "/api/v1/collected-papers/oeis-a386381-ordinary-euler-totient-propagation/files/pdf?version=4"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-29T20:18:29.621147196Z",
+    "record": "oeis-a386381-ordinary-euler-totient-propagation",
+    "repository_name": "oeis-a386381-ordinary-euler-totient-propagation",
+    "source": {
+      "bytes": 16900,
+      "sha256": "831c30069b5cdbb4b1c8c7e46a1430dbdd3f3a3789d1e30bcc3d6810b8a9cd7e",
+      "url": "/api/v1/collected-papers/oeis-a386381-ordinary-euler-totient-propagation/files/source?version=4"
+    },
+    "title": "Shorter shifts for Kurkov's Euler-divisor conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-29T20:18:29.621147196Z",
+        "revision": "4",
+        "version": 4,
+        "version_label": null
+      }
+    ],
+    "work": "oeis-a386381-ordinary-euler-totient-propagation"
+  }
+}

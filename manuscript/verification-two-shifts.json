@@ -1,0 +1,16 @@
+{
+  "euler_indices": [
+    0,
+    192
+  ],
+  "valuation_checks": 193,
+  "exponents": [
+    1,
+    128
+  ],
+  "shift_range": "1 through 2*H_r for each r",
+  "starting_index_range": "0 through 192 minus shift",
+  "forward_shift_classifications": 1736,
+  "direct_divisibility_implications": 321876,
+  "least_shift_mod_4096": 4
+}

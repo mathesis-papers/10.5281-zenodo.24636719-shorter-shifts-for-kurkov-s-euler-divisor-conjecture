@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "members": [
+    {
+      "path": "README.md",
+      "bytes": 4071,
+      "sha256": "e0ecf41366085627defebc6f8a83c29bf2f85ecc0b852286021f89e0f90e33a9"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 1922,
+      "sha256": "b2a62601397d5a7b07d8b0f085372249e81a0b421283645d8a1f52cfae4aaffc"
+    },
+    {
+      "path": "note.tex",
+      "bytes": 21080,
+      "sha256": "3518e38f5066d4cb03cfa1ff9f0a21b3c1e683d8dd873babcd0690dc1fab0814"
+    },
+    {
+      "path": "verification-carmichael.json",
+      "bytes": 500,
+      "sha256": "2fa58d7447475f3460685473ef254513573bc1b2d3ca1dee49340b0a030bf5b0"
+    },
+    {
+      "path": "verification-two-shifts.json",
+      "bytes": 326,
+      "sha256": "130b389d158bdc20311a2b6ab6fa18edc6edff6d6381260d03481dc9aea504b9"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 1776,
+      "sha256": "9f8cf4fa132bd9a1a1769497187081490b0332f9378c196d024c1e479d689181"
+    },
+    {
+      "path": "verify-carmichael.py",
+      "bytes": 2370,
+      "sha256": "abe20ecda40c2b5092c32c77a68cfd53f28fdfdbf7d4b97cb4ef4e5757aac429"
+    },
+    {
+      "path": "verify-two-shifts.py",
+      "bytes": 2043,
+      "sha256": "55e89d48533c7f90b7b7716620197c1a8c48465ef52edcfadb472e7833684e60"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 6402,
+      "sha256": "4494c551e2c4b9504dbbe0d474d5b51ff72c65e9af5a3124a742e0bf81fa623a"
+    }
+  ]
+}
