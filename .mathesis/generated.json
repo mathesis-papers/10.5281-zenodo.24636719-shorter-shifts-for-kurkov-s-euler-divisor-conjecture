@@ -38,9 +38,9 @@
     "manuscript/verify-carmichael.py": "abe20ecda40c2b5092c32c77a68cfd53f28fdfdbf7d4b97cb4ef4e5757aac429",
     "manuscript/verify-two-shifts.py": "55e89d48533c7f90b7b7716620197c1a8c48465ef52edcfadb472e7833684e60",
     "manuscript/verify.py": "4494c551e2c4b9504dbbe0d474d5b51ff72c65e9af5a3124a742e0bf81fa623a",
-    "paper.json": "195265ede459899be16aeae2db04a2281627c0040b04d1c9c79d31fd33ff359e",
+    "paper.json": "d9afd4ac38694a757bb70c10e9c4f37aa66acde6a6a61b4057bbc776e5ec7d3b",
     "paper.pdf": "c9f13b3df3b57c8c5c59978caba06b5fc15c974dd11fab84ad29084781aacf35",
     "source.archive": "831c30069b5cdbb4b1c8c7e46a1430dbdd3f3a3789d1e30bcc3d6810b8a9cd7e"
   },
-  "snapshot_identity": "6ed1ce3ffbb9f0a3359d7851bcca6712a1b84470d5de1acc9987cb95eb5a120f"
+  "snapshot_identity": "e30acf352af8574508cda9aa6253c483b20f6bc5ee3d271925c132a12020a52e"
 }
